@@ -1,0 +1,9 @@
+[project]
+name = "resqnet-live-control"
+version = "1.0.0"
+description = "ResQNet Live Network Control Centre — Monitor, test, and demonstrate the ResQNet Packet Tracer network"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+
